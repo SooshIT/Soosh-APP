@@ -1,0 +1,432 @@
+{
+  "main_categories": [],
+  "subcategories": [],
+  "all_categories": [
+    {
+      "Main Category": "Creativity & Arts",
+      "Sub-Categories": "Visual Arts",
+      "Examples / Specifics": "Painting, Drawing, Sculpture, Digital Art, Graffiti, Calligraphy, Origami, Manga/Comics"
+    },
+    {
+      "Sub-Categories": "Music & Performance",
+      "Examples / Specifics": "Singing, Instruments (Guitar, Piano, Violin, Drums, Flute), DJing, Music Production, Dance (Ballet, Hip-hop, Salsa, Zumba), Theatre, Acting"
+    },
+    {
+      "Sub-Categories": "Writing & Storytelling",
+      "Examples / Specifics": "Poetry, Blogging, Scriptwriting, Novels, Copywriting, Fan Fiction, Spoken Word"
+    },
+    {
+      "Sub-Categories": "Design & Media",
+      "Examples / Specifics": "Photography, Videography, Animation, UX/UI, AR/VR Design"
+    },
+    {
+      "Main Category": "Education & Tutoring",
+      "Sub-Categories": "Academic Subjects",
+      "Examples / Specifics": "Maths, Science, History, Geography, Economics, Literature"
+    },
+    {
+      "Sub-Categories": "Test Prep & Exams",
+      "Examples / Specifics": "GCSE, A-Level, SAT, GRE, IELTS, GMAT, Civil Service Exams"
+    },
+    {
+      "Sub-Categories": "Language Learning",
+      "Examples / Specifics": "ESL, Spanish, French, German, Mandarin, Hindi, Sign Language"
+    },
+    {
+      "Sub-Categories": "Special Education",
+      "Examples / Specifics": "Dyslexia Support, Autism Support, SEN Tutoring"
+    },
+    {
+      "Main Category": "Lifestyle & Wellness",
+      "Sub-Categories": "Fitness & Sports",
+      "Examples / Specifics": "Yoga, Pilates, Running, Martial Arts, Calisthenics, CrossFit"
+    },
+    {
+      "Sub-Categories": "Mental Health",
+      "Examples / Specifics": "Meditation, Mindfulness, Journaling, Therapy Support"
+    },
+    {
+      "Sub-Categories": "Nutrition & Cooking",
+      "Examples / Specifics": "Baking, Vegan Recipes, Regional Dishes, Meal Prep, Food Styling"
+    },
+    {
+      "Sub-Categories": "Gardening & Outdoors",
+      "Examples / Specifics": "Urban Gardening, Permaculture, Botany, Hiking, Camping, Birdwatching"
+    },
+    {
+      "Main Category": "Tech & Digital Innovation",
+      "Sub-Categories": "Programming",
+      "Examples / Specifics": "Web Dev, Mobile Apps, Game Dev, Blockchain, Quantum Computing"
+    },
+    {
+      "Sub-Categories": "Data & AI",
+      "Examples / Specifics": "Machine Learning, Data Science, Prompt Engineering, Generative AI"
+    },
+    {
+      "Sub-Categories": "Content Creation",
+      "Examples / Specifics": "YouTube, TikTok, Podcasting, Streaming, Blogging"
+    },
+    {
+      "Sub-Categories": "Maker Culture",
+      "Examples / Specifics": "Robotics, 3D Printing, Drone Building, Arduino, Raspberry Pi"
+    },
+    {
+      "Main Category": "Hobbies & Crafts",
+      "Sub-Categories": "Handicrafts",
+      "Examples / Specifics": "Knitting, Embroidery, Quilting, Pottery, Weaving, Crochet"
+    },
+    {
+      "Sub-Categories": "DIY & Woodwork",
+      "Examples / Specifics": "Carpentry, Furniture Restoration, Metalwork, Leatherwork"
+    },
+    {
+      "Sub-Categories": "Collectibles",
+      "Examples / Specifics": "Stamps, Coins, Model Trains, Bonsai, Antiques"
+    },
+    {
+      "Sub-Categories": "Creative Crafts",
+      "Examples / Specifics": "Jewelry Making, Candle Making, Soap Making, Resin Art"
+    },
+    {
+      "Main Category": "Social & Community",
+      "Sub-Categories": "Volunteering",
+      "Examples / Specifics": "Animal Shelters, Community Cleanups, Disaster Relief, Blood Donation"
+    },
+    {
+      "Sub-Categories": "Coaching & Mentorship",
+      "Examples / Specifics": "Career Coaching, Peer Tutoring, Leadership Development"
+    },
+    {
+      "Sub-Categories": "Public Engagement",
+      "Examples / Specifics": "Debating, Toastmasters, Social Activism"
+    },
+    {
+      "Sub-Categories": "Cause-based",
+      "Examples / Specifics": "Climate Action, Human Rights, Fundraising, Advocacy"
+    },
+    {
+      "Main Category": "Entrepreneurship & Side Hustles",
+      "Sub-Categories": "Freelancing",
+      "Examples / Specifics": "Design, Writing, Coding, Marketing, Consulting"
+    },
+    {
+      "Sub-Categories": "E-Commerce",
+      "Examples / Specifics": "Dropshipping, Handmade Goods, Digital Products, NFTs"
+    },
+    {
+      "Sub-Categories": "Startups",
+      "Examples / Specifics": "Pitch Training, Business Planning, Growth Hacking"
+    },
+    {
+      "Sub-Categories": "Events",
+      "Examples / Specifics": "Workshop Hosting, Cooking Classes, Fitness Bootcamps"
+    },
+    {
+      "Main Category": "Culture & Travel",
+      "Sub-Categories": "Travel & Exploration",
+      "Examples / Specifics": "Backpacking, Solo Travel, Budget Travel, Luxury Travel, Family Trips, Digital Nomad Lifestyle"
+    },
+    {
+      "Sub-Categories": "Adventure Activities",
+      "Examples / Specifics": "Hiking, Trekking, Mountain Climbing, Rafting, Kayaking, Scuba Diving, Snorkeling, Skydiving, Paragliding"
+    },
+    {
+      "Sub-Categories": "Local Experiences",
+      "Examples / Specifics": "Exploring New Cities, Walking Tours, Food Tours, Street Photography, Visiting Local Markets"
+    },
+    {
+      "Sub-Categories": "Cultural Exploration",
+      "Examples / Specifics": "Museums, Monuments, Heritage Walks, Architecture Appreciation, Religious & Spiritual Sites"
+    },
+    {
+      "Sub-Categories": "Outdoor Recreation",
+      "Examples / Specifics": "Swimming, Surfing, Cycling, Camping, Rock Climbing, Skiing, Snowboarding"
+    },
+    {
+      "Sub-Categories": "Travel Content Creation",
+      "Examples / Specifics": "Travel Blogging, Vlogging, Photography, Drone Videography"
+    },
+    {
+      "Sub-Categories": "Hospitality & Guiding",
+      "Examples / Specifics": "Local Guide Services, Airbnb Experiences, Tour Organising"
+    },
+    {
+      "Sub-Categories": "Global Cuisine",
+      "Examples / Specifics": "Street Food Tasting, Culinary Tourism, Wine & Coffee Tasting, Regional Cooking Classes"
+    },
+    {
+      "Sub-Categories": "Cultural Arts",
+      "Examples / Specifics": "Regional Music, Dance Forms, Handicrafts, Storytelling, Traditional Festivals"
+    },
+    {
+      "Sub-Categories": "Language & Exchange",
+      "Examples / Specifics": "Learning Languages, Hosting International Travelers, Cultural Exchanges"
+    },
+    {
+      "Main Category": "Sports & Recreation",
+      "Sub-Categories": "Team Sports",
+      "Examples / Specifics": "Football, Cricket, Basketball, Volleyball, Rugby"
+    },
+    {
+      "Sub-Categories": "Individual Sports",
+      "Examples / Specifics": "Tennis, Badminton, Golf, Swimming, Athletics"
+    },
+    {
+      "Sub-Categories": "Adventure Sports",
+      "Examples / Specifics": "Rock Climbing, Surfing, Scuba Diving, Kayaking, Paragliding"
+    },
+    {
+      "Sub-Categories": "Esports & Gaming",
+      "Examples / Specifics": "Competitive Gaming, Game Streaming, Game Development, VR/AR Gaming"
+    },
+    {
+      "Main Category": "Professional Skills",
+      "Sub-Categories": "Business",
+      "Examples / Specifics": "Project Management, Agile, Entrepreneurship, Product Ownership"
+    },
+    {
+      "Sub-Categories": "Tech Careers",
+      "Examples / Specifics": "Cybersecurity, Cloud (AWS, Azure, GCP), Networking, DevOps"
+    },
+    {
+      "Sub-Categories": "Creative Careers",
+      "Examples / Specifics": "Digital Marketing, Branding, Copywriting"
+    },
+    {
+      "Sub-Categories": "Career Growth",
+      "Examples / Specifics": "CV Writing, Interview Prep, LinkedIn Branding"
+    },
+    {
+      "Main Category": "Health & Care",
+      "Sub-Categories": "Health",
+      "Examples / Specifics": "Nutrition, Fitness Training, Preventive Healthcare"
+    },
+    {
+      "Sub-Categories": "Caregiving",
+      "Examples / Specifics": "Childcare, Elderly Care, Disability Support"
+    },
+    {
+      "Sub-Categories": "Alternative Healing",
+      "Examples / Specifics": "Ayurveda, Reiki, Herbal Medicine, Acupuncture"
+    },
+    {
+      "Main Category": "Special Interest & STEM",
+      "Sub-Categories": "Science Clubs",
+      "Examples / Specifics": "Astronomy, Physics Experiments, Chemistry Labs"
+    },
+    {
+      "Sub-Categories": "Engineering",
+      "Examples / Specifics": "Robotics Teams, Formula Student, DIY Mechanics"
+    },
+    {
+      "Sub-Categories": "Lifestyle Clubs",
+      "Examples / Specifics": "Book Clubs, Chess, Wine & Coffee Appreciation"
+    },
+    {
+      "Sub-Categories": "Futurism",
+      "Examples / Specifics": "Space Exploration, Tech Ethics, Futurist Thinking"
+    },
+    {
+      "Main Category": "Sustainability & Environment",
+      "Sub-Categories": "Eco-Living",
+      "Examples / Specifics": "Recycling, Zero-Waste Living, Composting"
+    },
+    {
+      "Sub-Categories": "Climate Action",
+      "Examples / Specifics": "Renewable Energy, Carbon Reduction, Green Living"
+    },
+    {
+      "Sub-Categories": "Animal Welfare",
+      "Examples / Specifics": "Wildlife Conservation, Pet Care, Veterinary Support"
+    },
+    {
+      "Main Category": "Faith & Religion",
+      "Sub-Categories": "Religious Studies",
+      "Examples / Specifics": "Christianity, Islam, Hinduism, Buddhism, Sikhism, Judaism, Interfaith"
+    },
+    {
+      "Sub-Categories": "Philosophy & Ethics",
+      "Examples / Specifics": "Comparative Religion, Moral Philosophy, Spiritual Ethics"
+    },
+    {
+      "Sub-Categories": "Faith Practices",
+      "Examples / Specifics": "Prayer, Meditation, Fasting, Pilgrimage, Scripture Study"
+    },
+    {
+      "Sub-Categories": "Community & Service",
+      "Examples / Specifics": "Faith-based Mentoring, Volunteering via Churches/Mosques/Temples"
+    },
+    {
+      "Sub-Categories": "Cultural Traditions",
+      "Examples / Specifics": "Festivals, Rituals, Sacred Music, Religious Arts"
+    },
+    {
+      "Main Category": "Household & Everyday Living",
+      "Sub-Categories": "Home Management",
+      "Examples / Specifics": "Cleaning, Organising, Decluttering, Time Management"
+    },
+    {
+      "Sub-Categories": "DIY & Repairs",
+      "Examples / Specifics": "Plumbing, Electrical, Home Improvement"
+    },
+    {
+      "Sub-Categories": "Family & Parenting",
+      "Examples / Specifics": "Parenting Tips, Child Development, Elderly Care"
+    },
+    {
+      "Sub-Categories": "Personal Finance",
+      "Examples / Specifics": "Household Budgeting, Saving on Bills, Household Investments"
+    },
+    {
+      "Sub-Categories": "Sustainable Living",
+      "Examples / Specifics": "Energy Efficiency, Recycling, Composting, Green Homes"
+    },
+    {
+      "Main Category": "Finance & Money Management",
+      "Sub-Categories": "Personal Finance",
+      "Examples / Specifics": "Budgeting, Saving, Debt Management, Emergency Funds"
+    },
+    {
+      "Sub-Categories": "Investments",
+      "Examples / Specifics": "Stock Market, Mutual Funds, Bonds, ETFs, Crypto, Gold"
+    },
+    {
+      "Sub-Categories": "Wealth Building",
+      "Examples / Specifics": "Real Estate, Passive Income, Retirement Planning"
+    },
+    {
+      "Sub-Categories": "Financial Literacy",
+      "Examples / Specifics": "Understanding Credit, Tax Basics, Insurance Planning"
+    },
+    {
+      "Sub-Categories": "Entrepreneurship Finance",
+      "Examples / Specifics": "Startup Budgeting, Fundraising, Angel Investing"
+    },
+    {
+      "Sub-Categories": "Advanced Finance",
+      "Examples / Specifics": "Derivatives, Portfolio Management, Risk Analysis"
+    },
+    {
+      "Sub-Categories": "Sustainable Finance",
+      "Examples / Specifics": "ESG Funds, Green Investments, Impact Investing"
+    },
+    {
+      "Main Category": "Employment & Reskilling (Policy-Aligned)",
+      "Sub-Categories": "Digital Skills",
+      "Examples / Specifics": "AI Basics, Cloud, Cybersecurity, Data Analysis"
+    },
+    {
+      "Sub-Categories": "Green Jobs",
+      "Examples / Specifics": "EV Skills, Retrofit, Renewable Energy, Recycling"
+    },
+    {
+      "Sub-Categories": "Vocational Skills",
+      "Examples / Specifics": "Plumbing, Welding, Carpentry, Beauty Therapy, Electrical"
+    },
+    {
+      "Sub-Categories": "Career Returners",
+      "Examples / Specifics": "Parents & Carers, Long-Term Unemployed, Mid-Career Switchers"
+    },
+    {
+      "Sub-Categories": "Workforce Readiness",
+      "Examples / Specifics": "CV Building, Soft Skills, Interview Coaching"
+    },
+    {
+      "Main Category": "Digital & AI Literacy (Policy-Aligned)",
+      "Sub-Categories": "Digital Inclusion",
+      "Examples / Specifics": "Device Basics, Online Safety, Productivity Apps"
+    },
+    {
+      "Sub-Categories": "AI for All",
+      "Examples / Specifics": "Prompt Engineering, Chatbots, Automation"
+    },
+    {
+      "Sub-Categories": "Coding for All",
+      "Examples / Specifics": "Python, HTML/CSS, Scratch for Kids"
+    },
+    {
+      "Sub-Categories": "Workplace Tools",
+      "Examples / Specifics": "Excel, Teams, Jira, Power BI, Project Software"
+    },
+    {
+      "Main Category": "Green & Sustainability Skills (Policy-Aligned)",
+      "Sub-Categories": "Renewable Energy Skills",
+      "Examples / Specifics": "Solar, Wind, EV Charging"
+    },
+    {
+      "Sub-Categories": "Circular Economy",
+      "Examples / Specifics": "Repair Cafés, Upcycling, Recycling Businesses"
+    },
+    {
+      "Sub-Categories": "Eco-Entrepreneurship",
+      "Examples / Specifics": "Sustainable Startups, Eco-Products"
+    },
+    {
+      "Sub-Categories": "Everyday Eco Habits",
+      "Examples / Specifics": "Composting, Green Shopping"
+    },
+    {
+      "Main Category": "Health & Social Care Skills (Policy-Aligned)",
+      "Sub-Categories": "Caregiving Careers",
+      "Examples / Specifics": "Elderly Care, Childcare, Disability Care"
+    },
+    {
+      "Sub-Categories": "NHS Pathways",
+      "Examples / Specifics": "Healthcare Assistant, Nursing Basics, Allied Health"
+    },
+    {
+      "Sub-Categories": "Mental Health Support",
+      "Examples / Specifics": "Counselling Basics, Peer Support, First Aid for Mental Health"
+    },
+    {
+      "Sub-Categories": "Community Health",
+      "Examples / Specifics": "Nutrition Campaigns, Local Health Programs"
+    },
+    {
+      "Main Category": "Inclusion & Accessibility (Policy-Aligned)",
+      "Sub-Categories": "Disability Support",
+      "Examples / Specifics": "Assistive Tech, Accessible Design, Inclusive Teaching"
+    },
+    {
+      "Sub-Categories": "Refugee & Migrant Support",
+      "Examples / Specifics": "English Language, Cultural Orientation, Job Readiness"
+    },
+    {
+      "Sub-Categories": "Women in Work",
+      "Examples / Specifics": "Returner Programs, Female Leadership"
+    },
+    {
+      "Sub-Categories": "Social Mobility",
+      "Examples / Specifics": "Mentoring, Skills Bootcamps for Youth"
+    },
+    {
+      "Main Category": "Jobs & Opportunities (New)",
+      "Sub-Categories": "Direct Listings (Soosh Marketplace)",
+      "Examples / Specifics": "Employers post roles directly (care homes, SMEs, startups)"
+    },
+    {
+      "Sub-Categories": "Aggregated Listings",
+      "Examples / Specifics": "Jobs via APIs (Indeed, Reed, Gov.uk Jobs, NHS Jobs, LinkedIn)"
+    },
+    {
+      "Sub-Categories": "Return-to-Work Jobs",
+      "Examples / Specifics": "Flexible roles for carers, parents, older workers"
+    },
+    {
+      "Sub-Categories": "Green Jobs",
+      "Examples / Specifics": "Renewable energy, EV mechanics, retrofitters"
+    },
+    {
+      "Sub-Categories": "Health & Care Jobs",
+      "Examples / Specifics": "NHS support staff, carers, allied health"
+    },
+    {
+      "Sub-Categories": "Digital & AI Jobs",
+      "Examples / Specifics": "IT apprenticeships, digital marketing, cybersecurity"
+    },
+    {
+      "Sub-Categories": "Local Gigs & Side Hustles",
+      "Examples / Specifics": "Babysitting, tutoring, gardening, freelance gigs"
+    }
+  ]
+}
